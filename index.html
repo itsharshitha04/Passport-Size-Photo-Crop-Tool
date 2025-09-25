@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passport Photo Crop Tool</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- CropperJS CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Passport Size Photo Crop Tool</h2>
+
+    <!-- Upload input -->
+    <input type="file" id="fileInput" accept="image/*">
+
+    <!-- Image preview -->
+    <div class="image-box">
+      <img id="preview" alt="Upload an image">
+    </div>
+
+    <!-- Action buttons -->
+    <div class="btns">
+      <button id="cropBtn">Crop & Download</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
